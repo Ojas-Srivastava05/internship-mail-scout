@@ -10,7 +10,7 @@ A daily bot that scans **~960 company career portals and 13 job sources** for in
 ```
 
 > **Using an AI agent (Claude Code, Codex, Cursor…) to set this up?**
-> Point it at [`SETUP_FOR_AGENTS.md`](SETUP_FOR_AGENTS.md) — it is a complete, step-by-step runbook written for agents.
+> Point it at [`SETUP_FOR_AGENTS.md`](SETUP_FOR_AGENTS.md) (PDF: [`docs/Internship_Mail_Scout_Agent_Runbook.pdf`](docs/Internship_Mail_Scout_Agent_Runbook.pdf)) — a complete, step-by-step runbook written for agents.
 
 ---
 
