@@ -1,0 +1,5 @@
+Company,Career Portal,Sector
+# Add one company per line. Lines starting with # are ignored.
+# Greenhouse / Lever / Ashby portal URLs are auto-detected and polled via their APIs.
+# Example:
+# Example Corp,https://boards.greenhouse.io/examplecorp,Fintech

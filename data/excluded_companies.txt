@@ -1,0 +1,3 @@
+# Companies you never want in your digest — one name per line.
+# Example:
+# Some Company
